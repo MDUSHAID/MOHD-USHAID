@@ -1,0 +1,37 @@
+                          PYTHON LANGCHAIN NOTES
+------------------------------------
+Basic 1
+print("Hello World")
+print("Hello Vijay")
+print("Harsh is a Good Boy")
+print("hi")
+------------------------------------
+Variables and datatypes
+int,float,string,boolean,real and imag number
+----------------------------------------------
+#float
+b=2.34
+print("Value of b is",b,"hi") #comma adds space by default
+print(type(b))
+-------------------------------------------------------------
+#Type Conversion
+x=12
+print(float(x))
+print(x)
+---------------------------------------
+#Print(int("hi"))error
+print(int(True))
+-----------------------------------
+Opeartor and operand
+rite5fep
+
+QUESTIONS
+----------------------------------
+Write a python program that takes in a student name, class, and section. It should also take in five subject marks of the students and find the total mark and percentage. Display a result in such a way that their name, class, section, and percentage are printed.
+Input 3 numbers and return sum of them.
+Input a number and return square of it.
+  Write a program to:
+Take the temperature in Celsius as input (string format).
+Convert it into a float.
+Calculate the equivalent temperature in Fahrenheit using the formula: Fahrenheit=(Celsius×9/5)+32
+Print the result in both Celsius and Fahrenheit.
